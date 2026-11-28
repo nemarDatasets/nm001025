@@ -1,9 +1,58 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC",
+  "description": "Diffuse optical tomography (fNIRS) recordings from very preterm neonates enrolled in the BabyGlucoLight clinical trial, collected to study resting-state functional connectivity. The data capture task-free brain activity around episodes of hyper- and hypoglycemia. The dataset is BIDS-formatted and redistributed from the University of Padua research data repository.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Guy Antony Perkins": {},
+    "Sabrina Brigadoi": {
+      "orcid": "0000-0003-3032-7381",
+      "affiliations": [
+        {
+          "name": "University of Padova"
+        }
+      ]
+    },
+    "Silvia Guiducci": {},
+    "Alfonso Galderisi": {},
+    "Eugenio Baraldi": {},
+    "Daniele Trevisanuto": {},
+    "Elena Priante": {},
+    "Federica Savio": {},
+    "Giulia Res": {},
+    "Giacomo Bianco": {},
+    "Elisa De Pietri": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "diffuse optical tomography"
+    },
+    {
+      "term": "resting-state functional connectivity"
+    },
+    {
+      "term": "preterm neonates"
+    },
+    {
+      "term": "Hypoglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
+    },
+    {
+      "term": "Hyperglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
+    },
+    {
+      "term": "clinical trial"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.25430/researchdata.cab.unipd.it.00001655",
@@ -13,7 +62,7 @@
     {
       "identifier": "10.1117/1.NPh.13.S1.S13008",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001025",
@@ -26,14 +75,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "5.10 GB (183 files)"
   ],
@@ -43,35 +89,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Diffuse optical tomography (DOT) functional near-infrared spectroscopy (fNIRS) recordings collected within the BabyGlucoLight clinical trial, acquired to assess resting-state functional connectivity (rsFC) in infants. The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (protocols 4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. The dataset is a BIDS-formatted re-release of the original University of Padua research data deposit (DOI 10.25430/researchdata.cab.unipd.it.00001655; first author Perkins, 2025), shared under CC-BY-4.0. It comprises 183 files (about 5.1 GB) of SNIRF recordings with accompanying JSON and TSV metadata.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "diffuse optical tomography"
-    },
-    {
-      "term": "resting-state functional connectivity"
-    },
-    {
-      "term": "infants"
-    },
-    {
-      "term": "Clinical Trial",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D016430"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
-    }
-  ],
-  "source_hash": "2826240d8b4f0d3aa7eee29d3601297a2dd5a245b8e44ebd5ab8c700b6cc9fcb"
+  "source_hash": "14defc6dadf67aaca06b98a752f431dd99afb3b5f6c7eb6867d35da880c2ffa8"
 }
