@@ -2,6 +2,11 @@
 
 BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
 
+
+## Citation and contact
+
+Guy Antony Perkins, Sabrina Brigadoi, Silvia Guiducci, Alfonso Galderisi, Eugenio Baraldi, Daniele Trevisanuto, Elena Priante, Federica Savio, Giulia Res, Giacomo Bianco, Elisa De Pietri. "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC". https://researchdata.cab.unipd.it/id/eprint/1655. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Attribution
 
 - **Source URL:** https://researchdata.cab.unipd.it/id/eprint/1655
@@ -11,3 +16,12 @@ BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.
 ## Ethics Approval
 
 > The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13037429 (doi:10.1117/1.NPh.13.S1.S13008))
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The trial was approved by the Institutional Ethics Committee of the University Hospital of Padua (Italy) (4773/AO/19 AOP1813 and 5005/AO/21 AOP2216) and conducted according to the Declaration of Helsinki. (pmc_html:PMC13037429 (doi:10.1117/1.NPh.13.S1.S13008)).
+
+## At a glance
+
+- 3 participant(s); 182 SNIRF recording(s); task(s): firsteu, lasteu; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).

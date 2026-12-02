@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Authors": [
     "Guy Antony Perkins",
     "Sabrina Brigadoi",
@@ -27,7 +27,7 @@
   "SourceDatasets": [
     {
       "URL": "https://researchdata.cab.unipd.it/id/eprint/1655",
-      "DOI": "doi:10.25430/researchdata.cab.unipd.it.00001655"
+      "DOI": "10.25430/researchdata.cab.unipd.it.00001655"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
