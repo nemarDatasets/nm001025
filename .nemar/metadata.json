@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC",
-  "description": "Diffuse optical tomography (fNIRS) recordings from very preterm neonates enrolled in the BabyGlucoLight clinical trial, collected to study resting-state functional connectivity. The data capture task-free brain activity around episodes of hyper- and hypoglycemia. The dataset is BIDS-formatted and redistributed from the University of Padua research data repository.",
+  "description": "Diffuse optical tomography (fNIRS) recordings from very preterm neonates enrolled in the BabyGlucoLight clinical trial, collected to study resting-state functional connectivity around episodes of hyper- and hypoglycemia. The dataset is a BIDS conversion of the original University of Padua release, with 182 SNIRF recordings from 3 participants sampled at 10 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,14 +40,7 @@
       "term": "preterm neonates"
     },
     {
-      "term": "Hypoglycemia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
-    },
-    {
-      "term": "Hyperglycemia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
+      "term": "glycemia"
     },
     {
       "term": "clinical trial"
@@ -89,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "14defc6dadf67aaca06b98a752f431dd99afb3b5f6c7eb6867d35da880c2ffa8"
+  "source_hash": "689c077ee7f494db355b2c929b23710f13bd471eb8a47f26ae16b50b74877717"
 }
