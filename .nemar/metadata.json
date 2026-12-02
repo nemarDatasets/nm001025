@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC",
-  "description": "Diffuse optical tomography (fNIRS) recordings from very preterm neonates enrolled in the BabyGlucoLight clinical trial, collected to study resting-state functional connectivity around episodes of hyper- and hypoglycemia. The dataset is a BIDS conversion of the original University of Padua release, with 182 SNIRF recordings from 3 participants sampled at 10 Hz.",
+  "description": "Continuous-wave fNIRS/diffuse optical tomography resting-state recordings from three very preterm neonates enrolled in the BabyGlucoLight clinical trial. The data cover first and last euglycemic monitoring windows and were collected to study resting-state functional connectivity changes around hyper- and hypoglycemia. The dataset comprises 182 SNIRF recordings (about 146 hours) with 128 channels at 780 and 850 nm, organized in BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,10 +40,14 @@
       "term": "preterm neonates"
     },
     {
-      "term": "glycemia"
+      "term": "Hypoglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
     },
     {
-      "term": "clinical trial"
+      "term": "Hyperglycemia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
     }
   ],
   "related_identifiers": [
@@ -82,5 +86,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "689c077ee7f494db355b2c929b23710f13bd471eb8a47f26ae16b50b74877717"
+  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at 10 Hz using 8 sources and 8 detectors (128 channels at 780 and 850 nm) in very preterm neonates during clinical monitoring. Source recordings were converted to BIDS-NIRS SNIRF format without filtering or resampling, and 3-D optode coordinates were exported in mm.",
+  "source_hash": "18e13177bfc2ad2a18a6454928a6868cc02b485be4a727112687127662f0e831"
 }
