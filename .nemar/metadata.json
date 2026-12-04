@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC",
-  "description": "Continuous-wave fNIRS/diffuse optical tomography recordings from three infants (sub-03, sub-10, sub-25) enrolled in the BabyGlucoLight clinical trial, collected for resting-state functional connectivity analysis. The recordings use 128 channels (8 sources x 8 detectors at 780 and 850 nm) sampled at 10 Hz during first and last euglycemic monitoring windows. The data were converted to BIDS/SNIRF format from the open-access Research Data Unipd record 1655.",
-  "methods_description": "Homer2 continuous-wave intensity recordings (8 sources x 8 detectors, 780/850 nm, 10 Hz) were segmented at non-increasing timestamp jumps into contiguous runs of at least 50 samples and saved as SNIRF files. No filtering or resampling was applied. Probe optode coordinates were exported to optodes.tsv and coordsystem.json files.",
+  "description": "Continuous-wave fNIRS/diffuse optical tomography recordings from three very preterm neonates (sub-03, sub-10, sub-25) enrolled in the BabyGlucoLight clinical trial, acquired during resting-state monitoring for functional connectivity analysis. The data comprise 182 SNIRF recordings (128 channels, 8 sources x 8 detectors, 780 and 850 nm, 10 Hz) covering the first and last euglycemic monitoring windows. The data were converted to BIDS from the open-access Research Data Unipd record.",
+  "methods_description": "Continuous-wave fNIRS/DOT recordings with 8 sources and 8 detectors at 780 and 850 nm, sampled at 10 Hz. Homer2 intensity .mat files were segmented at non-increasing timestamp jumps into contiguous SNIRF runs (at least 50 samples) without filtering or resampling. Optode coordinates were exported in mm.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,13 +37,15 @@
       "term": "resting-state functional connectivity"
     },
     {
-      "term": "neonatal hypoglycemia"
+      "term": "preterm neonates"
     },
     {
-      "term": "clinical trial"
+      "term": "glycemia"
     },
     {
-      "term": "infant"
+      "term": "Infant, Premature",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007234"
     }
   ],
   "related_identifiers": [
@@ -78,9 +80,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "74dbab4fafd04000a695bf3d75627022d5d83a170d671247a2da1e66b96202fc"
+  "source_hash": "907ca17e331ddbb112d6d8fbff8938c6a188e3201d65680d2f3a715bad0e7cf6"
 }
