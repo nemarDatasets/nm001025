@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC",
-  "description": "Continuous-wave fNIRS/diffuse optical tomography resting-state recordings from three very preterm neonates enrolled in the BabyGlucoLight clinical trial. The data cover first and last euglycemic monitoring windows and were collected to study resting-state functional connectivity changes around hyper- and hypoglycemia. The dataset comprises 182 SNIRF recordings (about 146 hours) with 128 channels at 780 and 850 nm, organized in BIDS.",
+  "description": "Continuous-wave fNIRS/diffuse optical tomography recordings from three infants (sub-03, sub-10, sub-25) enrolled in the BabyGlucoLight clinical trial, collected for resting-state functional connectivity analysis. The recordings use 128 channels (8 sources x 8 detectors at 780 and 850 nm) sampled at 10 Hz during first and last euglycemic monitoring windows. The data were converted to BIDS/SNIRF format from the open-access Research Data Unipd record 1655.",
+  "methods_description": "Homer2 continuous-wave intensity recordings (8 sources x 8 detectors, 780/850 nm, 10 Hz) were segmented at non-increasing timestamp jumps into contiguous runs of at least 50 samples and saved as SNIRF files. No filtering or resampling was applied. Probe optode coordinates were exported to optodes.tsv and coordsystem.json files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,17 +37,13 @@
       "term": "resting-state functional connectivity"
     },
     {
-      "term": "preterm neonates"
+      "term": "neonatal hypoglycemia"
     },
     {
-      "term": "Hypoglycemia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007003"
+      "term": "clinical trial"
     },
     {
-      "term": "Hyperglycemia",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006943"
+      "term": "infant"
     }
   ],
   "related_identifiers": [
@@ -85,6 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Continuous-wave fNIRS/DOT recordings were acquired at 10 Hz using 8 sources and 8 detectors (128 channels at 780 and 850 nm) in very preterm neonates during clinical monitoring. Source recordings were converted to BIDS-NIRS SNIRF format without filtering or resampling, and 3-D optode coordinates were exported in mm.",
-  "source_hash": "18e13177bfc2ad2a18a6454928a6868cc02b485be4a727112687127662f0e831"
+  "source_hash": "74dbab4fafd04000a695bf3d75627022d5d83a170d671247a2da1e66b96202fc"
 }
