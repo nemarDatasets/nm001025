@@ -2,14 +2,15 @@
 
 ## What this dataset is
 
-Continuous-wave functional near-infrared spectroscopy / diffuse optical tomography (fNIRS/DOT) resting-state recordings from three very preterm neonates enrolled in the BabyGlucoLight clinical trial (`sub-03`, `sub-10`, `sub-25`), released on Research Data Unipd (`doi:10.25430/researchdata.cab.unipd.it.00001655`) alongside the resting-state functional connectivity (rsFC) study of hyper- and hypoglycemia in very preterm neonates (doi:10.1117/1.NPh.13.S1.S13008).
+Continuous-wave functional near-infrared spectroscopy / diffuse optical tomography (fNIRS/DOT) intensity recordings from three subjects (`sub-03`, `sub-10`, `sub-25`) converted exclusively from **Research Data Unipd record 1655** (`doi:10.25430/researchdata.cab.unipd.it.00001655`, `openAccess`, **CC-BY-4.0**, published 2025-10-07) accompanying the BabyGlucoLight rsFC study (doi:10.1117/1.NPh.13.S1.S13008). Unlike the separate embargoed Research Data Unipd record 1676 (`embargoedAccess`, not accessed), record 1655 is publicly open under CC-BY-4.0 and includes both reconstructed image volumes (`img_recon.mat`) and Homer2 continuous-wave intensity `.mat` files inside three subject ZIP archives.
 
 Each recording stores 128 continuous-wave amplitude channels (8 sources x 8 detectors at 780 nm and 850 nm) sampled at 10.0 Hz across first (`task-firsteu`) and last (`task-lasteu`) euglycemic/monitoring windows.
 
 ## Source and license
 
-- Source record: https://researchdata.cab.unipd.it/id/eprint/1655 (`doi:10.25430/researchdata.cab.unipd.it.00001655`)
-- License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International)
+- Source record & version: https://researchdata.cab.unipd.it/id/eprint/1655 (`doi:10.25430/researchdata.cab.unipd.it.00001655`, Eprint 1655, published 2025-10-07, `openAccess`; separate record 1676 is `embargoedAccess` and was not used)
+- Exact archive members converted: out of 12 per-subject ZIP archives in record 1655, only `PD3.zip` (`sub-03`), `PD10.zip` (`sub-10`), and `PD25.zip` (`sub-25`) contain Homer2 raw CW intensity `.mat` files (`*_first_eu_tot.mat` and `*_last_eu_tot.mat`, alongside `img_recon.mat`); the remaining 9 archives in record 1655 contain only `img_recon.mat` and were omitted.
+- License on the source record: CC-BY-4.0 (Creative Commons Attribution 4.0 International, verified across record 1655 metadata and converted archives)
 - Primary publication: Perkins GA, Brigadoi S, Guiducci S, Galderisi A, Baraldi E, Trevisanuto D, Priante E, Savio F, Res G, Bianco G, De Pietri E. *Neurophotonics* 13(S1):S13008, https://doi.org/10.1117/1.NPh.13.S1.S13008 (PMC13037429)
 
 ## Contents
@@ -24,7 +25,7 @@ Each recording stores 128 continuous-wave amplitude channels (8 sources x 8 dete
 
 ## Conversion
 
-The source continuous-wave fNIRS/DOT recordings from Research Data Unipd (`doi:10.25430/researchdata.cab.unipd.it.00001655`) were organized into BIDS-NIRS SNIRF format (`sub-*/nirs/`) without filtering, resampling, or altering the signal arrays. Probe optode coordinates from the source files were exported to `*_optodes.tsv` and `*_coordsystem.json`.
+From Research Data Unipd record 1655 (`PD3.zip`, `PD10.zip`, `PD25.zip`), only non-`wrongbis` Homer2 continuous-wave `.mat` files (`*_first_eu_tot.mat` -> `task-firsteu`, `*_last_eu_tot.mat` -> `task-lasteu`) holding `t`, `d` (128 CW amplitude channels across 8 sources x 8 detectors at 780/850 nm), and `SD` probe geometry were converted. Continuous monitoring intervals within each file were segmented strictly at backward or non-increasing timestamp jumps (`dt <= 0`), keeping contiguous 10.0 Hz windows of >= 50 samples as separate SNIRF runs (`sub-*/nirs/`) without filtering, resampling, or altering the signal arrays. Probe optode coordinates from `SD` were exported to `*_optodes.tsv` and `*_coordsystem.json`.
 
 ## Known limitations
 

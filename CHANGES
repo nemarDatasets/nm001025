@@ -1,3 +1,8 @@
+1.0.3 2026-12-04
+  - Clarified exact source record provenance (Research Data Unipd record 1655, openAccess, CC-BY-4.0, published 2025-10-07 vs embargoed record 1676), exact converted archive members (PD3.zip, PD10.zip, PD25.zip *_first_eu_tot.mat / *_last_eu_tot.mat skipping wrongbis), and dt<=0 segmentation into task-firsteu/task-lasteu.
+  - Removed placeholder author key from .nemar/metadata.json.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-02
   - README rewritten with factual overview, contents, conversion, known limitations, and verified ethics; removed false no-licence boilerplate and dangling conversion pointer.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).
