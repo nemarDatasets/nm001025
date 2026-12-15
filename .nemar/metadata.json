@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS (DOT) data of the BabyGlucoLight clinical trial for rsFC",
-  "description": "Continuous-wave fNIRS/diffuse optical tomography recordings from three very preterm neonates (sub-03, sub-10, sub-25) enrolled in the BabyGlucoLight clinical trial, acquired during resting-state monitoring for functional connectivity analysis. The data comprise 182 SNIRF recordings (128 channels, 8 sources x 8 detectors, 780 and 850 nm, 10 Hz) covering the first and last euglycemic monitoring windows. The data were converted to BIDS from the open-access Research Data Unipd record.",
-  "methods_description": "Continuous-wave fNIRS/DOT recordings with 8 sources and 8 detectors at 780 and 850 nm, sampled at 10 Hz. Homer2 intensity .mat files were segmented at non-increasing timestamp jumps into contiguous SNIRF runs (at least 50 samples) without filtering or resampling. Optode coordinates were exported in mm.",
+  "description": "Continuous-wave functional near-infrared spectroscopy / diffuse optical tomography (fNIRS/DOT) recordings from three very preterm neonates in the BabyGlucoLight clinical trial, used to study resting-state functional connectivity. Data comprise 182 SNIRF recordings (128 channels, 10 Hz) acquired during first and last euglycemic monitoring windows, converted to BIDS from a public Research Data Unipd record.",
+  "methods_description": "Homer2 continuous-wave intensity files (8 sources x 8 detectors at 780 and 850 nm, 10 Hz) were segmented at non-increasing timestamp jumps into contiguous runs of at least 50 samples and saved as SNIRF without filtering or resampling. Probe optode coordinates were exported to optodes.tsv and coordsystem.json files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "907ca17e331ddbb112d6d8fbff8938c6a188e3201d65680d2f3a715bad0e7cf6"
+  "source_hash": "e2631bb6b00036ee09a2f0f36e7ea566031471d8631c3edb9cab0e506cf60a30"
 }
